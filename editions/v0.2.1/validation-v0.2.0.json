@@ -1,0 +1,17 @@
+{
+  "images_in_scope": 33,
+  "images_in_source_inventory": 38,
+  "image_states": {
+    "initial-read": 7,
+    "ocr-compared-with-targeted-source-review": 5,
+    "ocr-compared": 26
+  },
+  "tei_p5_schema": "passed",
+  "cff_1_2_0_schema": "passed",
+  "frozen_body_comparison": "passed",
+  "format_sha256": {
+    "transcription.json": "85e6b10abbfb0b2800760f144092117d8892b1d8d886b0cbe5db038d85e4fcbc",
+    "transcription.txt": "66cfe9259ea2cde86fa34885b6b194df1ba137c95efa1704603dc450f5bc6a7b",
+    "transcription.tei.xml": "01aa0a35bd9c6affe1e72f1c8f1f7a9f1d7813dc363d8b8451d6b81285d41558"
+  }
+}

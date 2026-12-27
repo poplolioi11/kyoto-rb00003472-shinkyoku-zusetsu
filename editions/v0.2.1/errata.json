@@ -1,0 +1,32 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.24405227",
+  "concept_doi": "10.5281/zenodo.24405043",
+  "base_archive_sha256": "881e82d91be3324546d11d3efbefb410a7be51a1cbbf46e6638f41aae4834bb1",
+  "editor": "Chu, Chen-Yu",
+  "scope": "This edition records targeted AI review of the cited images with earlier readings visible. The original review logs are historical. No human verification or accuracy assessment is claimed.",
+  "position_convention": "Zero-based Unicode code points in the indicated unit of the preceding edition. End excluded. Image regions give the approximate context in pixels from the upper left as [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 33,
+      "unit": "f33-r-c11",
+      "start": 18,
+      "end": 19,
+      "before": "斯",
+      "after": "轍",
+      "decision": "採用",
+      "reason": "「驗」下字左側見車旁，右側收攵，暫從「轍」。中間筆畫密集，保留「斯」「輟」異讀。",
+      "source_image_sha256": "28321a0eb44d63666e225fb0e1a4e7def5666014abd0fa379c82530cc9514ee1",
+      "source_image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00003472%2FRB00003472_00033_0.ptif/full/2000,/0/default.jpg",
+      "bbox_xyxy": [
+        1064,
+        307,
+        1136,
+        1145
+      ],
+      "base_frame_sha256": "28321a0eb44d63666e225fb0e1a4e7def5666014abd0fa379c82530cc9514ee1"
+    }
+  ]
+}
